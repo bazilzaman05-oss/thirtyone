@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Local database
+db.sqlite3
+
+# Django generated files
+media/
+staticfiles/
+
+# Frontend
+node_modules/
+dist/
